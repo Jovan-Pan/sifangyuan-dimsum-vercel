@@ -1,0 +1,6 @@
+[
+  { "id": "promo1", "src": "/promo/promo1.webp", "alt": "Promo 1", "visible": true, "order": 1 },
+  { "id": "promo2", "src": "/promo/promo2.webp", "alt": "Promo 2", "visible": true, "order": 2 },
+  { "id": "promo3", "src": "/promo/promo3.webp", "alt": "Promo 3", "visible": true, "order": 3 },
+  { "id": "promo4", "src": "/promo/promo4.webp", "alt": "Promo 4", "visible": true, "order": 4 }
+]

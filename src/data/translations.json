@@ -1,0 +1,517 @@
+{
+  "heroLine1A": {
+    "en": "The Only",
+    "cn": "唯一的",
+    "id": "Satu-Satunya"
+  },
+  "heroNonHalal": {
+    "en": "NON-HALAL",
+    "cn": "非清真",
+    "id": "NON-HALAL"
+  },
+  "heroLine2A": {
+    "en": "Dimsum Restaurant in",
+    "cn": "点心餐厅在",
+    "id": "Restoran Dimsum di"
+  },
+  "heroBatam": {
+    "en": "BATAM",
+    "cn": "巴淡岛",
+    "id": "BATAM"
+  },
+  "heroOpenHours": {
+    "en": "Open Daily 07:00 - 22:00",
+    "cn": "每天营业 07:00 - 22:00",
+    "id": "Buka Setiap Hari 07:00 - 22:00"
+  },
+  "heroBtnMenu": {
+    "en": "View Menu",
+    "cn": "查看菜单",
+    "id": "Lihat Menu"
+  },
+  "heroBtnReservation": {
+    "en": "Reservation",
+    "cn": "预约",
+    "id": "Reservasi"
+  },
+  "navHome": {
+    "en": "Home",
+    "cn": "首页",
+    "id": "Beranda"
+  },
+  "navAbout": {
+    "en": "About",
+    "cn": "关于",
+    "id": "Tentang"
+  },
+  "navMenu": {
+    "en": "Menu",
+    "cn": "菜单",
+    "id": "Menu"
+  },
+  "navBranches": {
+    "en": "Branches",
+    "cn": "分店",
+    "id": "Cabang"
+  },
+  "navContact": {
+    "en": "Contact",
+    "cn": "联系",
+    "id": "Kontak"
+  },
+  "navOrder": {
+    "en": "Reservation",
+    "cn": "预约",
+    "id": "Reservasi"
+  },
+  "aboutLabel": {
+    "en": "About Us",
+    "cn": "关于我们",
+    "id": "Tentang Kami"
+  },
+  "aboutTitle": {
+    "en": "Si Fang Yuan",
+    "cn": "四方缘点心",
+    "id": "四方缘点心"
+  },
+  "aboutSubtitle": {
+    "en": "Hongkong Flavors in Batam",
+    "cn": "巴淡岛的港式风味",
+    "id": "Tradisi Rasa Hongkong di Batam"
+  },
+  "aboutP1": {
+    "en": "Si Fang Yuan is a crowd-favorite Dim Sum spot in Batam, loved by locals and tourists for its nostalgic vibe, authentic flavors, and wide selection from Dim Sum to main courses – expect a queue, especially on weekends.",
+    "cn": "四方缘是巴淡岛最受欢迎的点心餐厅，深受当地人和游客喜爱，以其怀旧氛围、正宗风味和从点心到主菜的丰富选择而闻名——周末经常需要排队。",
+    "id": "Si Fang Yuan adalah tempat Dim Sum favorit di Batam, dicintai oleh warga lokal dan wisatawan karena suasana nostalgia, cita rasa autentik, dan pilihan lengkap dari Dim Sum hingga hidangan utama – bersiaplah untuk antre, terutama di akhir pekan."
+  },
+  "aboutStatMenu": {
+    "en": "Menu Items",
+    "cn": "菜品",
+    "id": "Menu"
+  },
+  "aboutStatMenuValue": {
+    "en": "100+",
+    "cn": "100+",
+    "id": "100+"
+  },
+  "aboutStatSinceValue": {
+    "en": "Since 2022",
+    "cn": "始于 2022",
+    "id": "Since 2022"
+  },
+  "aboutStatSince": {
+    "en": "Established",
+    "cn": "创立",
+    "id": "Berdiri"
+  },
+  "aboutStatInstaValue": {
+    "en": "Photo Spot",
+    "cn": "打卡拍照",
+    "id": "Photo Spot"
+  },
+  "aboutStatInsta": {
+    "en": "Must Visit",
+    "cn": "必去之地",
+    "id": "Wajib Kunjungi"
+  },
+  "valueTitle": {
+    "en": "Our Value",
+    "cn": "我们的价值",
+    "id": "Nilai Kami"
+  },
+  "valueSubtitle": {
+    "en": "Fresh, Authentic, Handmade",
+    "cn": "新鲜 · 正宗 · 手工",
+    "id": "Segar, Autentik, Buatan Tangan"
+  },
+  "valueDesc": {
+    "en": "Our commitment to freshness ensures that every ingredient is handpicked and sourced with the utmost care, guaranteeing a burst of flavors in every dish. We take pride in fostering a warm and inviting atmosphere, where customers can savor not just our culinary creations but also the joy that comes with shared meals.",
+    "cn": "我们对新鲜度的承诺确保每一种食材都经过精心挑选和采购，保证每道菜都有浓郁的风味。我们以营造温暖舒适的环境为荣，让顾客不仅能品尝我们的美食，还能享受共享美食的快乐。",
+    "id": "Komitmen kami terhadap kesegaran memastikan setiap bahan dipilih dan disortir dengan cermat, menjamin ledakan rasa di setiap hidangan. Kami bangga menciptakan suasana yang hangat dan ramah, di mana pelanggan dapat menikmati tidak hanya kreasi kuliner kami tetapi juga kebahagiaan yang hadir bersama makanan bersama."
+  },
+  "signatureLabel": {
+    "en": "Signature",
+    "cn": "招牌",
+    "id": "Signature"
+  },
+  "signatureTitle": {
+    "en": "Signature Dishes",
+    "cn": "招牌菜 招牌菜",
+    "id": "Menu Andalan"
+  },
+  "signatureDesc": {
+    "en": "Must-try popular dishes",
+    "cn": "必尝人气菜品",
+    "id": "Hidangan terpopuler yang wajib dicoba"
+  },
+  "signatureBadge": {
+    "en": "Signature",
+    "cn": "招牌",
+    "id": "招牌"
+  },
+  "menuLabel": {
+    "en": "Full Menu",
+    "cn": "完整菜单",
+    "id": "Menu Lengkap"
+  },
+  "menuTitle": {
+    "en": "Menu",
+    "cn": "菜單書 菜单",
+    "id": "菜單書 Menu"
+  },
+  "menuDesc": {
+    "en": "Over 100 authentic dim sum dishes",
+    "cn": "超过100种正宗点心",
+    "id": "Lebih dari 100 pilihan hidangan dim sum autentik"
+  },
+  "menuSearch": {
+    "en": "Search menu... (hakau, 烧卖, prawn)",
+    "cn": "搜索菜品... (虾饺, 烧卖, prawn)",
+    "id": "Cari menu... (hakau, 烧卖, prawn)"
+  },
+  "catKukus": {
+    "en": "Steamed Dim Sum",
+    "cn": "蒸点心",
+    "id": "Dim Sum Kukus"
+  },
+  "catPao": {
+    "en": "Pao & Cakes",
+    "cn": "包点糕类",
+    "id": "Pao & Kue"
+  },
+  "catGoreng": {
+    "en": "Fried Dim Sum",
+    "cn": "炸点心",
+    "id": "Gorengan"
+  },
+  "catCheongfun": {
+    "en": "Cheong Fun & Baked",
+    "cn": "肠粉 & 烘烤",
+    "id": "Cheong Fun & Panggang"
+  },
+  "catDessert": {
+    "en": "Dessert",
+    "cn": "甜点",
+    "id": "Dessert"
+  },
+  "catBbq": {
+    "en": "BBQ",
+    "cn": "烧烤",
+    "id": "BBQ"
+  },
+  "catLamian": {
+    "en": "Lamian",
+    "cn": "拉面",
+    "id": "Lamian"
+  },
+  "catMaincourse": {
+    "en": "Main Course",
+    "cn": "主菜",
+    "id": "Main Course"
+  },
+  "catCongee": {
+    "en": "Congee",
+    "cn": "粥",
+    "id": "Bubur"
+  },
+  "catVegetables": {
+    "en": "Vegetables",
+    "cn": "蔬菜",
+    "id": "Sayuran"
+  },
+  "catMinuman": {
+    "en": "Beverages",
+    "cn": "饮料",
+    "id": "Minuman"
+  },
+  "promoLabel": {
+    "en": "SPECIAL PROMO",
+    "cn": "特别优惠",
+    "id": "PROMO SPESIAL"
+  },
+  "promoTitle": {
+    "en": "Happy Hours",
+    "cn": "欢乐时光 欢乐时光",
+    "id": "Happy Hours"
+  },
+  "promoDesc": {
+    "en": "Enjoy 35% off all dim sum menu during Happy Hours! Valid daily for dine-in. Visit your nearest branch now!",
+    "cn": "欢乐时光期间所有点心菜单享受35%折扣！每日堂食有效。立即前往最近的分店！",
+    "id": "Nikmati diskon 35% untuk semua menu dim sum selama Happy Hours! Berlaku setiap hari untuk dine-in. Segera kunjungi cabang terdekat Anda!"
+  },
+  "promoBtnBranches": {
+    "en": "View Branches",
+    "cn": "查看分店",
+    "id": "Lihat Cabang"
+  },
+  "promoBtnContact": {
+    "en": "Contact Us",
+    "cn": "联系我们",
+    "id": "Hubungi Kami"
+  },
+  "promoRunningLabel": {
+    "en": "ONGOING PROMOS",
+    "cn": "限时优惠",
+    "id": "PROMO BERJALAN"
+  },
+  "promoRunningTitle": {
+    "en": "Current Promotions",
+    "cn": "当前优惠活动",
+    "id": "Promo Berlangsung"
+  },
+  "promoPopupBtnPromo": {
+    "en": "View Promos",
+    "cn": "查看优惠",
+    "id": "Lihat Promo"
+  },
+  "promoPopupBtnReserve": {
+    "en": "Reservation",
+    "cn": "预约",
+    "id": "Reservasi"
+  },
+  "promoPopupDontShow": {
+    "en": "Don't show this again",
+    "cn": "不再显示",
+    "id": "Jangan tampilkan lagi"
+  },
+  "promoHHTitle": {
+    "en": "Happy Hours 35% OFF",
+    "cn": "欢乐时光 35% 折扣",
+    "id": "Happy Hours 35% OFF"
+  },
+  "promoHHTime": {
+    "en": "Daily 15:00 - 17:30 WIB",
+    "cn": "每日 15:00 - 17:30 WIB",
+    "id": "Setiap Hari 15:00 - 17:30 WIB"
+  },
+  "promoHHDining": {
+    "en": "Dine-in Only",
+    "cn": "仅限堂食",
+    "id": "Hanya Dine-in"
+  },
+  "promoHHAllMenu": {
+    "en": "All Dim Sum Menu",
+    "cn": "所有点心菜单",
+    "id": "Semua Menu Dim Sum"
+  },
+  "promoNewTitle": {
+    "en": "New Menu Launch",
+    "cn": "新菜单上线",
+    "id": "Menu Baru Tersedia"
+  },
+  "promoNewDesc": {
+    "en": "Try our latest creations!",
+    "cn": "尝试我们的最新菜品！",
+    "id": "Coba kreasi terbaru kami!"
+  },
+  "promoNewItems": {
+    "en": "5+ New Dishes",
+    "cn": "5+ 道新菜",
+    "id": "5+ Menu Baru"
+  },
+  "promoFamilyTitle": {
+    "en": "Family Package",
+    "cn": "家庭套餐",
+    "id": "Paket Keluarga"
+  },
+  "promoFamilyDesc": {
+    "en": "Perfect for family gatherings",
+    "cn": "家庭聚餐首选",
+    "id": "Cocok untuk kumpul keluarga"
+  },
+  "promoFamilyPrice": {
+    "en": "Starting from Rp 250.000",
+    "cn": "Rp 250.000 起",
+    "id": "Mulai dari Rp 250.000"
+  },
+  "promoLunchTitle": {
+    "en": "Lunch Special Combo",
+    "cn": "午餐特惠套餐",
+    "id": "Paket Spesial Makan Siang"
+  },
+  "promoLunchDesc": {
+    "en": "Quick & satisfying lunch",
+    "cn": "快速又满足的午餐",
+    "id": "Makan siang cepat & memuaskan"
+  },
+  "promoLunchPrice": {
+    "en": "Rp 89.000/nett",
+    "cn": "Rp 89.000/nett",
+    "id": "Rp 89.000/nett"
+  },
+  "promoGroupTitle": {
+    "en": "Group Feast 8+ Pax",
+    "cn": "8人以上团购",
+    "id": "Paket Rame 8+ Orang"
+  },
+  "promoGroupDesc": {
+    "en": "Great value for big groups",
+    "cn": "大团体超值",
+    "id": "Hemat untuk rombongan"
+  },
+  "promoGroupBonus": {
+    "en": "Free Tea for All",
+    "cn": "全场免费茶水",
+    "id": "Teh Gratis Semua"
+  },
+  "branchesLabel": {
+    "en": "Location",
+    "cn": "位置",
+    "id": "Lokasi"
+  },
+  "branchesTitle": {
+    "en": "Our Branches",
+    "cn": "分店 我们的分店",
+    "id": "分店 Cabang Kami"
+  },
+  "branchHours": {
+    "en": "07:00 - 22:00 WIB (Every Day)",
+    "cn": "07:00 - 22:00 WIB (每天)",
+    "id": "07:00 - 22:00 WIB (Setiap Hari)"
+  },
+  "galleryLabel": {
+    "en": "Gallery",
+    "cn": "画廊",
+    "id": "Galeri"
+  },
+  "galleryTitle": {
+    "en": "氛围 Atmosphere 四方缘",
+    "cn": "氛围 氛围 四方缘",
+    "id": "氛围 Suasana 四方缘"
+  },
+  "galleryDesc": {
+    "en": "Experience the warmth of Hongkong dim sum atmosphere",
+    "cn": "感受港式点心的温暖氛围",
+    "id": "Rasakan hangatnya suasana dim sum Hongkong"
+  },
+  "communalSubtitle": {
+    "en": "Family · Dine Together",
+    "cn": "一家人 · 一起用餐",
+    "id": "Keluaraga · Makan Bersama"
+  },
+  "communalTitle": {
+    "en": "四方之缘，以食相聚",
+    "cn": "四方之缘，以食相聚",
+    "id": "四方之缘，以食相聚"
+  },
+  "communalDesc": {
+    "en": "At Si Fang Yuan, every table is a gathering place. From small families to large groups, our warm atmosphere is designed for togetherness — just like the yum cha tradition in Hongkong.",
+    "cn": "在四方缘，每张桌子都是聚会之地。从小家庭到大型团体，我们温暖的氛围专为团聚而设计——如同香港的饮茶传统。",
+    "id": "Di Si Fang Yuan, setiap meja adalah tempat berkumpul. Dari keluarga kecil hingga rombongan besar, suasana hangat kami dirancang untuk kebersamaan — seperti tradisi yum cha di Hongkong."
+  },
+  "communalTogetherness": {
+    "en": "Togetherness",
+    "cn": "团聚",
+    "id": "Kebersamaan"
+  },
+  "communalTradition": {
+    "en": "Tradition",
+    "cn": "传统",
+    "id": "Tradisi"
+  },
+  "communalQuality": {
+    "en": "Quality",
+    "cn": "品质",
+    "id": "Kualitas"
+  },
+  "contactLabel": {
+    "en": "Contact",
+    "cn": "联系",
+    "id": "Kontak"
+  },
+  "contactTitle": {
+    "en": "Contact Us",
+    "cn": "联系 联系我们",
+    "id": "Hubungi Kami"
+  },
+  "operatingHours": {
+    "en": "Operating Hours",
+    "cn": "营业时间 营业时间",
+    "id": "Jam Operasional"
+  },
+  "everyday": {
+    "en": "Every Day",
+    "cn": "每天",
+    "id": "Setiap Hari (Everyday)"
+  },
+  "open": {
+    "en": "Open",
+    "cn": "开门",
+    "id": "Buka"
+  },
+  "close": {
+    "en": "Close",
+    "cn": "关门",
+    "id": "Tutup"
+  },
+  "footerTagline": {
+    "en": "四方缘点心 · Dim Sum in Batam",
+    "cn": "四方缘点心 · 巴淡岛点心",
+    "id": "四方缘点心 · Dim Sum in Batam"
+  },
+  "brandName": {
+    "en": "Si Fang Yuan",
+    "cn": "四方缘",
+    "id": "Si Fang Yuan"
+  },
+  "brandSubtitle": {
+    "en": "四方缘 Dim Sum",
+    "cn": "四方缘 点心",
+    "id": "Si Fang Yuan Dim Sum"
+  },
+  "heroScroll": {
+    "en": "Scroll",
+    "cn": "滚动",
+    "id": "Scroll"
+  },
+  "menuVegetarian": {
+    "en": "Vegetarian",
+    "cn": "素食",
+    "id": "Vegetarian"
+  },
+  "reviewsLabel": {
+    "en": "Reviews",
+    "cn": "评价",
+    "id": "Ulasan"
+  },
+  "reviewsTitle": {
+    "en": "What People Say",
+    "cn": "食客好评",
+    "id": "Kata Mereka"
+  },
+  "lastOrder": {
+    "en": "Last Order",
+    "cn": "最后点单",
+    "id": "Last Order"
+  },
+  "footerBrand": {
+    "en": "Si Fang Yuan Dimsum",
+    "cn": "四方缘点心",
+    "id": "Si Fang Yuan Dimsum"
+  },
+  "footerCopyright": {
+    "en": "All rights reserved.",
+    "cn": "版权所有。",
+    "id": "Hak cipta dilindungi."
+  },
+  "btnGoogleMaps": {
+    "en": "Google Maps",
+    "cn": "谷歌地图",
+    "id": "Google Maps"
+  },
+  "contactInstagram": {
+    "en": "Instagram",
+    "cn": "Instagram",
+    "id": "Instagram"
+  },
+  "contactFacebook": {
+    "en": "Facebook",
+    "cn": "Facebook",
+    "id": "Facebook"
+  },
+  "contactWhatsApp": {
+    "en": "WhatsApp",
+    "cn": "WhatsApp",
+    "id": "WhatsApp"
+  }
+}

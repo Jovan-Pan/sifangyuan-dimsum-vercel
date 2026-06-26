@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Penuin Branch",
+    "nameCn": "本尼分店",
+    "address": "Komplek Pertokoan Penuin Blok N No. 1-3, Kota Batam, Kepulauan Riau 29441",
+    "phone": "0811 7707 703",
+    "waLink": "https://wa.me/628117707703",
+    "mapsLink": "https://maps.google.com/?q=Si+Fang+Yuan+Penuin+Batam",
+    "mapEmbed": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3988.8!2d104.0099424!3d1.1345666!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31d989b8a48ff377%3A0x9b9962265c167346!2sSi%20Fang%20Yuan%20Dimsum!5e0!3m2!1sid!2sid"
+  },
+  {
+    "name": "Thamrin Branch",
+    "nameCn": "淡林分店",
+    "address": "Komp Nagoya Thamrin City Block G 9-12, Batam",
+    "phone": "0811 7004 4448",
+    "waLink": "https://wa.me/6281170044448",
+    "mapsLink": "https://maps.google.com/?q=Si+Fang+Yuan+Thamrin+Batam",
+    "mapEmbed": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3988.8!2d104.0148734!3d1.1446679!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31d98904ea75836d%3A0x42fd7218dd3cdf21!2sSi%20Fang%20Yuan%20Dimsum%20Thamrin!5e0!3m2!1sid!2sid"
+  }
+]

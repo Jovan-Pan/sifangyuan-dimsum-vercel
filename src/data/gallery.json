@@ -1,0 +1,82 @@
+[
+  {
+    "id": "dim1",
+    "src": "/images/gallery/dim1.webp",
+    "alt": "Dim Sum Gallery 1",
+    "span": true,
+    "visible": false,
+    "order": 1
+  },
+  {
+    "id": "dim2",
+    "src": "/images/gallery/dim2.webp",
+    "alt": "Dim Sum Gallery 2",
+    "span": false,
+    "visible": true,
+    "order": 2
+  },
+  {
+    "id": "dim3",
+    "src": "/images/gallery/dim3.webp",
+    "alt": "Dim Sum Gallery 3",
+    "span": true,
+    "visible": true,
+    "order": 3
+  },
+  {
+    "id": "dim4",
+    "src": "/images/gallery/dim4.webp",
+    "alt": "Dim Sum Gallery 4",
+    "span": false,
+    "visible": true,
+    "order": 4
+  },
+  {
+    "id": "dim5",
+    "src": "/images/gallery/dim5.webp",
+    "alt": "Dim Sum Gallery 5",
+    "span": false,
+    "visible": true,
+    "order": 5
+  },
+  {
+    "id": "dim6",
+    "src": "/images/gallery/dim6.webp",
+    "alt": "Dim Sum Gallery 6",
+    "span": true,
+    "visible": true,
+    "order": 6
+  },
+  {
+    "id": "dim7",
+    "src": "/images/gallery/dim7.webp",
+    "alt": "Dim Sum Gallery 7",
+    "span": false,
+    "visible": true,
+    "order": 7
+  },
+  {
+    "id": "dim8",
+    "src": "/images/gallery/dim8.webp",
+    "alt": "Dim Sum Gallery 8",
+    "span": false,
+    "visible": true,
+    "order": 8
+  },
+  {
+    "id": "dim9",
+    "src": "/images/gallery/dim9.webp",
+    "alt": "Dim Sum Gallery 9",
+    "span": true,
+    "visible": true,
+    "order": 9
+  },
+  {
+    "id": "dim10",
+    "src": "/images/gallery/dim10.webp",
+    "alt": "Dim Sum Gallery 10",
+    "span": false,
+    "visible": true,
+    "order": 10
+  }
+]

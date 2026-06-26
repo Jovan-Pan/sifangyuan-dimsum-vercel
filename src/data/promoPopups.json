@@ -1,0 +1,9 @@
+[
+  {
+    "id": "popup_default",
+    "image": "/promo/promo3.webp",
+    "title": "Happy Hours 35% OFF",
+    "description": "Daily 15:00 - 17:30 WIB, Dine-in Only",
+    "visible": true
+  }
+]

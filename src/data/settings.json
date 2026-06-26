@@ -1,0 +1,27 @@
+{
+  "operatingHours": {
+    "open": "07:00",
+    "close": "22:00",
+    "lastOrder": "21:30",
+    "timezone": "WIB",
+    "days": "Every Day"
+  },
+  "socialLinks": {
+    "instagram": "https://instagram.com/sifangyuandimsum",
+    "facebook": "https://facebook.com/sifangyuandimsum",
+    "whatsapp": "https://wa.me/628117707703",
+    "whatsappDisplay": "0811 7707 703",
+    "instagramHandle": "@sifangyuandimsum",
+    "facebookName": "Si Fang Yuan Dimsum"
+  },
+  "heroSection": {
+    "heroLine1A": "The Only",
+    "heroNonHalal": "NON-HALAL",
+    "heroLine2A": "Dimsum Restaurant in",
+    "heroBatam": "BATAM"
+  },
+  "contactInfo": {
+    "location": "Batam, Indonesia",
+    "type": "Non-Halal"
+  }
+}

@@ -1,0 +1,1414 @@
+[
+  {
+    "id": "kukus",
+    "label": "Dim Sum Kukus",
+    "labelCn": "蒸点心",
+    "labelEn": "Steamed Dim Sum",
+    "items": [
+      {
+        "name": "Hakau Treasure",
+        "nameCn": "寶藏蝦餃",
+        "nameEn": "Treasure Har Gow",
+        "price": "Rp 41.800",
+        "img": "hakau_treasure"
+      },
+      {
+        "name": "Hakau Kristal",
+        "nameCn": "水晶蝦餃",
+        "nameEn": "Crystal Har Gow",
+        "price": "Rp 31.800",
+        "img": "hakau_kristal"
+      },
+      {
+        "name": "Siu Mai Special",
+        "nameCn": "特别的烧卖",
+        "nameEn": "Special Siu Mai",
+        "price": "Rp 31.800",
+        "img": "siu_mai_special"
+      },
+      {
+        "name": "Siu Mai Ayam",
+        "nameCn": "鸡烧卖",
+        "nameEn": "Chicken Siu Mai",
+        "price": "Rp 28.800",
+        "img": "siu_mai_ayam"
+      },
+      {
+        "name": "Siu Mai Kepiting",
+        "nameCn": "螃蟹烧卖",
+        "nameEn": "Crab Siu Mai",
+        "price": "Rp 31.800",
+        "img": "siu_mai_kepiting"
+      },
+      {
+        "name": "Siaw Long Pao 3 Rasa",
+        "nameCn": "三种口味小笼包",
+        "nameEn": "3 Flavors Siaw Long Pao",
+        "price": "Rp 35.800",
+        "img": "siaw_long_pao_3rasa"
+      },
+      {
+        "name": "Siaw Long Pao",
+        "nameCn": "小笼包",
+        "nameEn": "Siaw Long Pao",
+        "price": "Rp 30.800",
+        "img": "siaw_long_pao"
+      },
+      {
+        "name": "Pangsit Kristal",
+        "nameCn": "水晶饺子",
+        "nameEn": "Crystal Dumpling",
+        "price": "Rp 31.800",
+        "img": "pangsit_kristal"
+      },
+      {
+        "name": "Tim Tahu & Udang",
+        "nameCn": "蒸虾豆腐",
+        "nameEn": "Steamed Prawn and Tofu",
+        "price": "Rp 38.800",
+        "img": "tim_tahu_udang"
+      },
+      {
+        "name": "Paikut Tim",
+        "nameCn": "清蒸排骨",
+        "nameEn": "Steamed Pork Ribs",
+        "price": "Rp 39.800",
+        "img": "paikut_tim"
+      },
+      {
+        "name": "Suikiau Cuka Pedas",
+        "nameCn": "麻辣酱饺子",
+        "nameEn": "Dumpling with Spicy Vinegar Sauce",
+        "price": "Rp 36.800",
+        "img": "suikiau_cuka_pedas"
+      },
+      {
+        "name": "Tim Babi Cincang",
+        "nameCn": "蒸猪肉碎",
+        "nameEn": "Steamed Minced Pork",
+        "price": "Rp 39.800",
+        "img": "tim_babi_cincang"
+      },
+      {
+        "name": "Kaki Ayam Lada Hitam",
+        "nameCn": "黑胡椒凤爪",
+        "nameEn": "Black Paper Chicken Feet",
+        "price": "Rp 30.800",
+        "img": "kaki_ayam_lada_hitam"
+      },
+      {
+        "name": "Lumpia Saus Tiram",
+        "nameCn": "蚝油春卷",
+        "nameEn": "Oyster Sauce Spring Rolls",
+        "price": "Rp 31.800",
+        "img": "lumpia_saus_tiram"
+      },
+      {
+        "name": "Lao Mai Kai",
+        "nameCn": "糯米鸡",
+        "nameEn": "Steamed Glutinous Rice",
+        "price": "Rp 33.800",
+        "img": "lao_mai_kai"
+      },
+      {
+        "name": "Mantao Tim",
+        "nameCn": "蒸馒头",
+        "nameEn": "Steamed Bun",
+        "price": "Rp 23.800",
+        "img": "mantao_tim"
+      },
+      {
+        "name": "Cha Siew Pao Tim",
+        "nameCn": "蒸熟叉烧包",
+        "nameEn": "Steamed BBQ Pork Bun",
+        "price": "Rp 25.800",
+        "img": "cha_siew_pao_tim"
+      }
+    ]
+  },
+  {
+    "id": "pao",
+    "label": "Pao & Kue",
+    "labelCn": "包点糕类",
+    "labelEn": "Pao & Cakes",
+    "items": [
+      {
+        "name": "Pao Bentuk Babi (Tausa)",
+        "nameCn": "猪形状的馒头",
+        "nameEn": "Pig Character Bun (Red Bean)",
+        "price": "Rp 25.800",
+        "img": "pao_bentuk_babi"
+      },
+      {
+        "name": "Pao Doraemon (Coklat)",
+        "nameCn": "哆啦A夢包子",
+        "nameEn": "Doraemon Bun (Chocolate)",
+        "price": "Rp 25.800",
+        "img": "pao_doraemon"
+      },
+      {
+        "name": "Pao Telur Asin",
+        "nameCn": "咸蛋包",
+        "nameEn": "Salted Egg Bun",
+        "price": "Rp 24.800",
+        "img": "pao_telur_asin"
+      },
+      {
+        "name": "Pao Talas",
+        "nameCn": "芋头包子",
+        "nameEn": "Taro Bun",
+        "price": "Rp 21.800",
+        "img": "pao_talas"
+      },
+      {
+        "name": "Pao Wijen",
+        "nameCn": "芝麻包子",
+        "nameEn": "Sesame Bun",
+        "price": "Rp 21.800",
+        "img": "pao_wijen"
+      },
+      {
+        "name": "Pao Jamur Tim",
+        "nameCn": "蘑菇包子",
+        "nameEn": "Steamed Mushroom Bun",
+        "price": "Rp 25.800",
+        "img": "pao_jamur_tim"
+      },
+      {
+        "name": "Kue Pandan Malaysia",
+        "nameCn": "马来西亚班兰蛋糕",
+        "nameEn": "Malaysia Pandan Cake",
+        "price": "Rp 24.800",
+        "img": "kue_pandan"
+      },
+      {
+        "name": "Pao Jamur Goreng",
+        "nameCn": "香菇包",
+        "nameEn": "Fried Mushroom Bun",
+        "price": "Rp 26.800",
+        "img": "pao_jamur_goreng"
+      }
+    ]
+  },
+  {
+    "id": "goreng",
+    "label": "Gorengan",
+    "labelCn": "炸点心",
+    "labelEn": "Fried Dim Sum",
+    "items": [
+      {
+        "name": "Pangsit Udang Mayones",
+        "nameCn": "虾饺蛋黄酱",
+        "nameEn": "Prawn Dumpling with Mayonnaise",
+        "price": "Rp 31.800",
+        "img": "pangsit_udang_mayones"
+      },
+      {
+        "name": "Pangsit Ku Chai",
+        "nameCn": "韭菜饺子",
+        "nameEn": "Chives Dumpling",
+        "price": "Rp 29.800",
+        "img": "pangsit_ku_chai"
+      },
+      {
+        "name": "Lumpia Kulit Tahu Goreng",
+        "nameCn": "虾春卷",
+        "nameEn": "Tofu Skin Spring Roll",
+        "price": "Rp 31.800",
+        "img": "lumpia_kulit_tahu"
+      },
+      {
+        "name": "Lumpia Isi Ayam",
+        "nameCn": "鸡肉春卷",
+        "nameEn": "Chicken Spring Roll",
+        "price": "Rp 28.800",
+        "img": "lumpia_isi_ayam"
+      },
+      {
+        "name": "Lumpia Sayur",
+        "nameCn": "蔬菜春卷",
+        "nameEn": "Vegetable Spring Roll",
+        "price": "Rp 24.800",
+        "img": "lumpia_sayur"
+      },
+      {
+        "name": "Lobak Kau Goreng",
+        "nameCn": "萝卜糕",
+        "nameEn": "Pan Fried Radish Cake",
+        "price": "Rp 31.800",
+        "img": "lobak_kau_goreng"
+      },
+      {
+        "name": "Ham Sui Kok",
+        "nameCn": "咸水角",
+        "nameEn": "Deepfried Glutinous Dumpling",
+        "price": "Rp 29.800",
+        "img": "ham_sui_kok"
+      },
+      {
+        "name": "Onde Onde Goreng",
+        "nameCn": "麻糰",
+        "nameEn": "Deep Fried Glutinous Rice",
+        "price": "Rp 31.800",
+        "img": "onde_onde_goreng"
+      },
+      {
+        "name": "Talas Goreng",
+        "nameCn": "炸芋头",
+        "nameEn": "Fried Taro",
+        "price": "Rp 31.800",
+        "img": "talas_goreng"
+      },
+      {
+        "name": "Kwo Tiek Shanghai",
+        "nameCn": "饺子",
+        "nameEn": "Shang Hai Dumpling",
+        "price": "Rp 29.800",
+        "img": "kwo_tiek"
+      },
+      {
+        "name": "Mantao Goreng",
+        "nameCn": "炸馒头",
+        "nameEn": "Fried Chinese Bun",
+        "price": "Rp 24.800",
+        "img": "mantao_goreng"
+      }
+    ]
+  },
+  {
+    "id": "cheongfun",
+    "label": "Cheong Fun & Panggang",
+    "labelCn": "肠粉 & 烘烤",
+    "labelEn": "Cheong Fun & Baked",
+    "items": [
+      {
+        "name": "Cheong Fun X.O Goreng",
+        "nameCn": "XO油炸肠粉",
+        "nameEn": "Fried Rice Noodles with XO",
+        "price": "Rp 36.800",
+        "img": "cheong_fun_xo"
+      },
+      {
+        "name": "Cheong Fun Lumpia",
+        "nameCn": "春卷肠粉",
+        "nameEn": "Springroll Rice Noodles",
+        "price": "Rp 30.800",
+        "img": "cheong_fun_lumpia"
+      },
+      {
+        "name": "Cheong Fun Cha Kwe",
+        "nameCn": "油条肠粉",
+        "nameEn": "Fried Cake Rice Noodles",
+        "price": "Rp 29.800",
+        "img": "cheong_fun_cha_kwe"
+      },
+      {
+        "name": "Cheong Fun Cha Siew",
+        "nameCn": "叉烧肠粉",
+        "nameEn": "Rice Noodles with Pork",
+        "price": "Rp 37.800",
+        "img": "cheong_fun_cha_siew"
+      },
+      {
+        "name": "Cheong Fun Udang",
+        "nameCn": "虾肠粉",
+        "nameEn": "Rice Noodles with Prawn",
+        "price": "Rp 37.800",
+        "img": "cheong_fun_udang"
+      },
+      {
+        "name": "Cheong Fun Udang Kari Malay",
+        "nameCn": "马来西亚咖喱猪肠粉",
+        "nameEn": "Prawn Rice Noodle with Curry Sauce",
+        "price": "Rp 37.800",
+        "img": "cheong_fun_kari_malay"
+      },
+      {
+        "name": "Pao Panggang Hongkong",
+        "nameCn": "香港烤包子",
+        "nameEn": "Hong Kong Baked Buns",
+        "price": "Rp 25.800",
+        "img": "pao_panggang"
+      },
+      {
+        "name": "Egg Tart Hongkong",
+        "nameCn": "港式蛋挞",
+        "nameEn": "Hongkong Egg Tart",
+        "price": "Rp 29.800",
+        "img": "egg_tart_hk"
+      },
+      {
+        "name": "Portugis Egg Tart",
+        "nameCn": "葡式蛋挞",
+        "nameEn": "Portuguese Egg Tart",
+        "price": "Rp 19.800",
+        "img": "egg_tart_portugis"
+      }
+    ]
+  },
+  {
+    "id": "dessert",
+    "label": "Dessert",
+    "labelCn": "甜点",
+    "labelEn": "Dessert",
+    "items": [
+      {
+        "name": "Buah Campur",
+        "nameCn": "大混合水果",
+        "nameEn": "Mix Fruits",
+        "price": "BIG: Rp 98.000 | SMALL: Rp 28.000",
+        "img": "buah_campur"
+      },
+      {
+        "name": "Puding Lemon Serai",
+        "nameCn": "香茅布丁",
+        "nameEn": "Lemongrass Pudding",
+        "price": "Rp 26.800",
+        "img": "puding_lemon_serai"
+      },
+      {
+        "name": "Puding Kelapa Thailand",
+        "nameCn": "泰国椰子布丁",
+        "nameEn": "Thailand Coconut Pudding",
+        "price": "Rp 98.800",
+        "img": "puding_kelapa"
+      },
+      {
+        "name": "Gui Ling Gao",
+        "nameCn": "龜苓膏",
+        "nameEn": "Gui Ling Gao",
+        "price": "Rp 28.800",
+        "img": "gui_ling_gao"
+      },
+      {
+        "name": "Puding Mangga",
+        "nameCn": "芒果布丁",
+        "nameEn": "Mango Pudding",
+        "price": "Rp 26.800",
+        "img": "puding_mangga"
+      },
+      {
+        "name": "Puding Alpukat",
+        "nameCn": "鳄梨布丁",
+        "nameEn": "Avocado Pudding",
+        "price": "Rp 26.800",
+        "img": "puding_alpukat"
+      },
+      {
+        "name": "Es Krim (Coklat/Vanila/Stroberi)",
+        "nameCn": "冰淇淋",
+        "nameEn": "Ice Cream",
+        "price": "Rp 31.800",
+        "img": "es_krim"
+      },
+      {
+        "name": "Pancake Goreng",
+        "nameCn": "饼子",
+        "nameEn": "Fried Pancake",
+        "price": "Rp 27.800",
+        "img": "pancake_goreng"
+      },
+      {
+        "name": "Pancake Durian",
+        "nameCn": "榴莲班戟",
+        "nameEn": "Durian Pancake",
+        "price": "Rp 44.800",
+        "img": "pancake_durian"
+      }
+    ]
+  },
+  {
+    "id": "bbq",
+    "label": "BBQ",
+    "labelCn": "烧烤",
+    "labelEn": "BBQ",
+    "items": [
+      {
+        "name": "Bebek Panggang",
+        "nameCn": "烤鸭",
+        "nameEn": "Roasted Duck",
+        "price": "1 ekor: Rp 378.000 | ½ ekor: Rp 189.000",
+        "img": "bebek_panggang"
+      },
+      {
+        "name": "Ayam Kampung Rebus",
+        "nameCn": "水煮鸡肉",
+        "nameEn": "Boiled Kampong Chicken",
+        "price": "1 ekor: Rp 288.000 | ½ ekor: Rp 144.000",
+        "img": "ayam_kampung_rebus"
+      },
+      {
+        "name": "Ayam Panggang Hongkong",
+        "nameCn": "烤鸡",
+        "nameEn": "Roasted Chicken",
+        "price": "1 ekor: Rp 178.000 | ½ ekor: Rp 89.000",
+        "img": "ayam_panggang_hk"
+      },
+      {
+        "name": "Babi Kecil Panggang",
+        "nameCn": "烤小猪",
+        "nameEn": "Roasted Suckling Pig",
+        "price": "Pre Order / Seasonal Price",
+        "img": "bbq"
+      },
+      {
+        "name": "Iga Babi Prancis",
+        "nameCn": "法式排骨",
+        "nameEn": "French Pork Ribs",
+        "price": "Rp 89.000",
+        "img": "iga_babi_prancis"
+      },
+      {
+        "name": "Sapo Babi Spesial",
+        "nameCn": "招牌猪肉砂锅",
+        "nameEn": "Signature Pork Clay Pot",
+        "price": "Rp 138.000",
+        "img": "sapo_babi_spesial"
+      },
+      {
+        "name": "Samcan Panggang",
+        "nameCn": "烤猪肉",
+        "nameEn": "Roasted Pork",
+        "price": "Rp 174.000",
+        "img": "samcan_panggang"
+      },
+      {
+        "name": "Cha Siew Madu Panggang",
+        "nameCn": "蜜汁叉烧",
+        "nameEn": "Roasted Pork with Honey",
+        "price": "Rp 164.000",
+        "img": "cha_siew_madu"
+      },
+      {
+        "name": "Kombinasi 2 Macam (Samcan & Cha Siew)",
+        "nameCn": "烧烤组合",
+        "nameEn": "Two Combination of BBQ",
+        "price": "Rp 194.000",
+        "img": "kombinasi_bbq"
+      },
+      {
+        "name": "Babi Hong Meichai",
+        "nameCn": "咸菜猪肉",
+        "nameEn": "Pork with Meichai Vegetable",
+        "price": "Rp 138.000",
+        "img": "babi_hong_meichai"
+      }
+    ]
+  },
+  {
+    "id": "lamian",
+    "label": "Lamian",
+    "labelCn": "拉面",
+    "labelEn": "Lamian",
+    "items": [
+      {
+        "name": "Lamian Zajhiang Ayam",
+        "nameCn": "特色鸡肉拉面",
+        "nameEn": "Chicken Lamian Zajhiang",
+        "price": "Rp 48.800",
+        "img": "lamian_ayam"
+      },
+      {
+        "name": "Lamian Kuah Kari Malay",
+        "nameCn": "辣咖喱拉面",
+        "nameEn": "Lamian with Malay Curry Soup",
+        "price": "Rp 54.800",
+        "img": "lamian_kari_malay"
+      },
+      {
+        "name": "Lamian Kuah Kari Udang",
+        "nameCn": "咖喱虾拉面汤",
+        "nameEn": "Lamian with Prawn Curry",
+        "price": "Rp 54.800",
+        "img": "lamian_kari_udang"
+      },
+      {
+        "name": "Lamian Babi Hong",
+        "nameCn": "猪肉拉面",
+        "nameEn": "Lamian with Pork",
+        "price": "Rp 89.800",
+        "img": "lamian_babi"
+      },
+      {
+        "name": "Lamian Pangsit Pedas",
+        "nameCn": "麻辣水饺拉面",
+        "nameEn": "Spicy Lamian with Dumplings",
+        "price": "Rp 54.800",
+        "img": "lamian_pangsit_pedas"
+      },
+      {
+        "name": "Lamian Szechuan",
+        "nameCn": "四川拉面",
+        "nameEn": "Szechuan Lamian",
+        "price": "Rp 49.800",
+        "img": "lamian_szechuan"
+      },
+      {
+        "name": "Lamian Vegetarian",
+        "nameCn": "素食主义者拉面",
+        "nameEn": "Vegetarian Lamian",
+        "price": "Rp 41.800",
+        "img": "lamian_vegetarian"
+      },
+      {
+        "name": "Lamian Bebek Panggang",
+        "nameCn": "烤鸭拉面",
+        "nameEn": "Roasted Duck Lamian",
+        "price": "Rp 62.800",
+        "img": "lamian_bebek_panggang"
+      },
+      {
+        "name": "Bola Udang",
+        "nameCn": "虾球",
+        "nameEn": "Prawn Balls",
+        "price": "Rp 31.800",
+        "img": "bola_udang"
+      }
+    ]
+  },
+  {
+    "id": "maincourse",
+    "label": "Main Course",
+    "labelCn": "主菜",
+    "labelEn": "Main Course",
+    "items": [
+      {
+        "name": "Mie Terbang",
+        "nameCn": "飞面",
+        "nameEn": "Flying Noodle",
+        "price": "Rp 50.800",
+        "img": "mie_terbang"
+      },
+      {
+        "name": "Mie Goreng Panjang Umur",
+        "nameCn": "长寿炒面",
+        "nameEn": "Longevity Fried Noodle",
+        "price": "Rp 46.800",
+        "img": "mie_goreng_panjang_umur"
+      },
+      {
+        "name": "Mie Goreng Ayam",
+        "nameCn": "鸡肉炒面",
+        "nameEn": "Fried Chicken Noodle",
+        "price": "Rp 41.800",
+        "img": "mie_goreng_ayam"
+      },
+      {
+        "name": "Mie Goreng Udang",
+        "nameCn": "虾仁炒面",
+        "nameEn": "Fried Prawn Noodle",
+        "price": "Rp 43.800",
+        "img": "mie_goreng_udang"
+      },
+      {
+        "name": "Mie Goreng Udang Saus Telur",
+        "nameCn": "蛋汁虾面",
+        "nameEn": "Fried Noodle with Prawn and Egg Sauce",
+        "price": "Rp 45.800",
+        "img": "mie_goreng_udang_saus_telur"
+      },
+      {
+        "name": "Mie Goreng Sayur",
+        "nameCn": "蔬菜炒面",
+        "nameEn": "Vegetarian Fried Noodle",
+        "price": "Rp 40.800",
+        "img": "mie_goreng_sayur"
+      },
+      {
+        "name": "Kwetiaw Goreng Sayur",
+        "nameCn": "蔬菜河粉",
+        "nameEn": "Vegetarian Flat Rice Noodle",
+        "price": "Rp 40.800",
+        "img": "kwetiaw_sayur"
+      },
+      {
+        "name": "Kwetiaw Udang Goreng",
+        "nameCn": "虾河粉",
+        "nameEn": "Fried Prawn Flat Rice Noodle",
+        "price": "Rp 43.800",
+        "img": "kwetiaw_udang"
+      },
+      {
+        "name": "Kwetiaw Udang Saus Telur",
+        "nameCn": "虾河粉(加蛋汁)",
+        "nameEn": "Fried Prawn Flat Rice Noodle with Egg Sauce",
+        "price": "Rp 45.800",
+        "img": "kwetiaw_udang_saus_telur"
+      },
+      {
+        "name": "Kwetiau Penang Pedas",
+        "nameCn": "Penang河粉",
+        "nameEn": "Penang Spicy Flat Rice Noodle",
+        "price": "Rp 44.800",
+        "img": "kwetiaw_penang"
+      },
+      {
+        "name": "Kwetiau Siram",
+        "nameCn": "烩粿条",
+        "nameEn": "Flat Rice Noodle with Soup",
+        "price": "Rp 43.800",
+        "img": "kwetiaw_siram"
+      },
+      {
+        "name": "Nasi Goreng Yangzhou",
+        "nameCn": "扬州炒饭",
+        "nameEn": "Yangzhou Fried Rice",
+        "price": "Rp 46.800",
+        "img": "nasi_goreng_yangzhou"
+      },
+      {
+        "name": "Nasi Goreng Ayam",
+        "nameCn": "鸡肉炒饭",
+        "nameEn": "Chicken Fried Rice",
+        "price": "Rp 41.800",
+        "img": "nasi_goreng_ayam"
+      },
+      {
+        "name": "Nasi Goreng Udang Pedas",
+        "nameCn": "香辣虾仁炒饭",
+        "nameEn": "Spicy Fried Rice with Prawn",
+        "price": "Rp 43.800",
+        "img": "nasi_goreng_udang_pedas"
+      },
+      {
+        "name": "Lobak Kau Cah Toge XO",
+        "nameCn": "XO酱萝卜糕",
+        "nameEn": "Sauted Radish with Bean Sprouts XO",
+        "price": "Rp 41.800",
+        "img": "lobak_kau_cah_xo"
+      },
+      {
+        "name": "Nasi Putih",
+        "nameCn": "米饭",
+        "nameEn": "Steamed Rice",
+        "price": "Rp 9.800",
+        "img": "nasi_putih"
+      },
+      {
+        "name": "Nasi Hainan",
+        "nameCn": "海南米饭",
+        "nameEn": "Hainan Rice",
+        "price": "Rp 12.800",
+        "img": "nasi_hainan"
+      },
+      {
+        "name": "Bihun Goreng Singapura",
+        "nameCn": "新加坡炒粉条",
+        "nameEn": "Singapore Fried Vermicelli",
+        "price": "Rp 44.800",
+        "img": "bihun_goreng_singapura"
+      },
+      {
+        "name": "Bihun Goreng Ayam",
+        "nameCn": "鸡肉炒粉丝",
+        "nameEn": "Chicken Fried Vermicelli",
+        "price": "Rp 41.800",
+        "img": "bihun_goreng_ayam"
+      },
+      {
+        "name": "Goh Yong",
+        "nameCn": "肉卷",
+        "nameEn": "Gohyong",
+        "price": "Rp 58.800",
+        "img": "goh_yong"
+      },
+      {
+        "name": "Udang Telur Asin",
+        "nameCn": "咸蛋虾",
+        "nameEn": "Salted Egg Prawn",
+        "price": "Rp 89.800",
+        "img": "udang_telur_asin"
+      },
+      {
+        "name": "Udang Goreng Gandum",
+        "nameCn": "面粉炸虾",
+        "nameEn": "Floured Fried Shrimp",
+        "price": "Rp 89.800",
+        "img": "udang_goreng_gandum"
+      },
+      {
+        "name": "Udang (Kupas) Kungpao",
+        "nameCn": "宫保虾仁",
+        "nameEn": "Kungpao Prawn",
+        "price": "Rp 80.800",
+        "img": "udang_kungpao"
+      },
+      {
+        "name": "Udang (Kupas) Goreng Mayones",
+        "nameCn": "蛋黄酱炸虾",
+        "nameEn": "Mayonnaise Fried Prawn",
+        "price": "Rp 80.800",
+        "img": "udang_mayones"
+      },
+      {
+        "name": "Udang (Kupas) Asam Manis",
+        "nameCn": "糖醋虾",
+        "nameEn": "Prawn with Sweet and Sour Sauce",
+        "price": "Rp 80.800",
+        "img": "udang_asam_manis"
+      },
+      {
+        "name": "Ayam Asam Manis",
+        "nameCn": "糖醋鸡",
+        "nameEn": "Fried Chicken with Sweet and Sour Sauce",
+        "price": "Rp 58.800",
+        "img": "ayam_asam_manis"
+      },
+      {
+        "name": "Ayam Goreng Cabe Rawit",
+        "nameCn": "辣椒炸鸡",
+        "nameEn": "Chili Fried Chicken",
+        "price": "Rp 58.800",
+        "img": "ayam_goreng_cabe"
+      },
+      {
+        "name": "Ayam Kungpao",
+        "nameCn": "宫保鸡丁",
+        "nameEn": "Kungpao Chicken",
+        "price": "Rp 58.800",
+        "img": "ayam_kungpao"
+      },
+      {
+        "name": "Babi Goreng Asam Manis",
+        "nameCn": "酸甜炸猪肉",
+        "nameEn": "Fried Pig with Sweet and Sour Sauce",
+        "price": "Rp 91.800",
+        "img": "babi_goreng_asam_manis"
+      },
+      {
+        "name": "Samcan Tumis Szechuan",
+        "nameCn": "四川炒三层肉",
+        "nameEn": "Szechuan Stir-Fried Pork Belly",
+        "price": "Rp 178.800",
+        "img": "samcan_tumis_szechuan"
+      },
+      {
+        "name": "Kerapu Goreng Asam Manis",
+        "nameCn": "糖醋炸石斑鱼",
+        "nameEn": "Fried Grouper Fish with Sweet and Sour Sauce",
+        "price": "Rp 388.800",
+        "img": "kerapu_asam_manis"
+      },
+      {
+        "name": "Kerapu Goreng Ala Hongkong",
+        "nameCn": "港式炸石斑鱼",
+        "nameEn": "Fried Grouper Fish with Hongkong Style",
+        "price": "Rp 388.800",
+        "img": "kerapu_hongkong"
+      },
+      {
+        "name": "Kerapu Goreng Dua Rasa",
+        "nameCn": "两种口味石斑鱼",
+        "nameEn": "Two Flavors Fried Grouper Fish",
+        "price": "Rp 428.800",
+        "img": "kerapu_goreng_dua_rasa"
+      },
+      {
+        "name": "Kulit Ikan Salmon Telur Asin",
+        "nameCn": "咸蛋三文鱼皮",
+        "nameEn": "Salted Egg Salmon Skin",
+        "price": "Rp 44.800",
+        "img": "salmon_telur_asin"
+      },
+      {
+        "name": "Kulit Ikan Salmon Szechuan",
+        "nameCn": "四川三文鱼皮",
+        "nameEn": "Szechuan Salmon Skin",
+        "price": "Rp 44.800",
+        "img": "salmon_szechuan"
+      },
+      {
+        "name": "Ayam Saus Lemon",
+        "nameCn": "柠檬汁鸡",
+        "nameEn": "Fried Chicken with Lemon Sauce",
+        "price": "Rp 68.800",
+        "img": "ayam_saus_lemon"
+      },
+      {
+        "name": "Tahu Kungpao",
+        "nameCn": "宫保豆腐",
+        "nameEn": "Kungpao Tofu",
+        "price": "Rp 42.800",
+        "img": "tahu_kungpao"
+      },
+      {
+        "name": "Tahu Goreng Cabe Garam",
+        "nameCn": "辣椒盐豆腐",
+        "nameEn": "Chili and Salty Fried Tofu",
+        "price": "Rp 42.800",
+        "img": "tahu_goreng_cabe"
+      },
+      {
+        "name": "Sup Wonton (5 Wonton)",
+        "nameCn": "云吞汤",
+        "nameEn": "Dumpling Soup",
+        "price": "Rp 42.800",
+        "img": "sup_wonton"
+      },
+      {
+        "name": "Sup Mie Wonton (3 Wonton)",
+        "nameCn": "面条云吞",
+        "nameEn": "Dumpling Soup with Noodle",
+        "price": "Rp 45.800",
+        "img": "sup_mie_wonton"
+      },
+      {
+        "name": "Mie Wonton Chasiew",
+        "nameCn": "面条云吞(叉烧)",
+        "nameEn": "Chasiew Dumpling Noodle",
+        "price": "Rp 62.800",
+        "img": "mie_wonton_chasiew"
+      },
+      {
+        "name": "Mie Chasiew",
+        "nameCn": "面条叉烧",
+        "nameEn": "Pork Noodle",
+        "price": "Rp 51.800",
+        "img": "mie_chasiew"
+      }
+    ]
+  },
+  {
+    "id": "congee",
+    "label": "Bubur",
+    "labelCn": "粥",
+    "labelEn": "Congee",
+    "items": [
+      {
+        "name": "Bubur Polos",
+        "nameCn": "稀饭",
+        "nameEn": "Plain Congee",
+        "price": "Rp 26.800",
+        "img": "bubur_polos"
+      },
+      {
+        "name": "Bubur Ayam",
+        "nameCn": "鸡肉粥",
+        "nameEn": "Chicken Congee",
+        "price": "Rp 36.800",
+        "img": "bubur_ayam"
+      },
+      {
+        "name": "Bubur Ayam dengan Telur Pitan",
+        "nameCn": "皮蛋鸡肉粥",
+        "nameEn": "Century Egg & Chicken Congee",
+        "price": "Rp 42.800",
+        "img": "bubur_ayam_telur_pitan"
+      },
+      {
+        "name": "Bubur Samcan",
+        "nameCn": "烧肉粥",
+        "nameEn": "Roasted Pork Congee",
+        "price": "Rp 49.800",
+        "img": "bubur_samcan"
+      },
+      {
+        "name": "Bubur Cha Siew",
+        "nameCn": "叉烧粥",
+        "nameEn": "Cha Siew Congee",
+        "price": "Rp 43.800",
+        "img": "bubur_cha_siew"
+      },
+      {
+        "name": "Bubur Telur Asin",
+        "nameCn": "咸蛋粥",
+        "nameEn": "Salted Egg Congee",
+        "price": "Rp 31.800",
+        "img": "bubur_telur_asin"
+      },
+      {
+        "name": "Telur Pitan",
+        "nameCn": "皮蛋",
+        "nameEn": "Century Egg",
+        "price": "Rp 19.800",
+        "img": "telur_pitan"
+      },
+      {
+        "name": "Telur Asin",
+        "nameCn": "鹹蛋",
+        "nameEn": "Salted Egg",
+        "price": "Rp 16.800",
+        "img": "telur_asin"
+      }
+    ]
+  },
+  {
+    "id": "vegetables",
+    "label": "Sayuran",
+    "labelCn": "蔬菜",
+    "labelEn": "Vegetables",
+    "items": [
+      {
+        "name": "Tumis Brokoli Bawang Putih",
+        "nameCn": "大蒜炒西兰花",
+        "nameEn": "Sauteed Broccoli with Garlic",
+        "price": "Rp 52.800",
+        "img": "sayur_brokoli"
+      },
+      {
+        "name": "Pak Choi Tumis Bawang Putih",
+        "nameCn": "炒白菜",
+        "nameEn": "Sauteed Bok Choy with Garlic",
+        "price": "Rp 37.800",
+        "img": "pak_choi_bawang_putih"
+      },
+      {
+        "name": "Pare Tumis Telur Asin",
+        "nameCn": "苦瓜炒咸蛋",
+        "nameEn": "Sauteed Bitter Melon with Salted Egg",
+        "price": "Rp 38.800",
+        "img": "pare_telur_asin"
+      },
+      {
+        "name": "Tumis Kangkung Terasi",
+        "nameCn": "炒水菠菜(配虾酱)",
+        "nameEn": "Sauteed Water Spinach with Shrimp Paste",
+        "price": "Rp 37.800",
+        "img": "kangkung_terasi"
+      },
+      {
+        "name": "Tumis Kangkung Bawang Putih",
+        "nameCn": "炒水菠菜(大蒜)",
+        "nameEn": "Sauteed Water Spinach with Garlic",
+        "price": "Rp 37.800",
+        "img": "kangkung_bawang_putih"
+      },
+      {
+        "name": "Tumis Baby Buncis Bawang Putih",
+        "nameCn": "炒蛋豆大蒜",
+        "nameEn": "Sauteed Baby Bean with Garlic",
+        "price": "Rp 54.800",
+        "img": "baby_buncis_bawang_putih"
+      },
+      {
+        "name": "Tauge Ikan Asin",
+        "nameCn": "咸鱼炒豆芽",
+        "nameEn": "Sauteed Bean Sprouts with Salted Fish",
+        "price": "Rp 37.800",
+        "img": "tauge_ikan_asin"
+      },
+      {
+        "name": "Baby Buncis Szechuan",
+        "nameCn": "四川豆子",
+        "nameEn": "Szechuan Baby Bean",
+        "price": "Rp 54.800",
+        "img": "baby_buncis_szechuan"
+      },
+      {
+        "name": "Pohcai Aneka Telur",
+        "nameCn": "破菜加鸡蛋",
+        "nameEn": "Pohcai with Various Egg",
+        "price": "Rp 51.800",
+        "img": "pohcai_aneka_telur"
+      },
+      {
+        "name": "Jamur Enoki Goreng",
+        "nameCn": "炸金针菇",
+        "nameEn": "Fried Enoki Mushroom",
+        "price": "Rp 31.800",
+        "img": "jamur_enoki_goreng"
+      },
+      {
+        "name": "Jamur Enoki Telur Asin",
+        "nameCn": "咸蛋金针菇",
+        "nameEn": "Salted Egg Enoki Mushroom",
+        "price": "Rp 31.800",
+        "img": "jamur_enoki_telur_asin"
+      },
+      {
+        "name": "Baby Buncis Goreng Telur Asin",
+        "nameCn": "咸蛋豆",
+        "nameEn": "Fried Baby Bean with Salted Egg",
+        "price": "Rp 54.800",
+        "img": "baby_buncis_telur_asin"
+      },
+      {
+        "name": "Capcai Ayam",
+        "nameCn": "鸡肉杂菜",
+        "nameEn": "Chicken Capcai",
+        "price": "Rp 40.800",
+        "img": "capcai_ayam"
+      },
+      {
+        "name": "Capcai Kuah",
+        "nameCn": "雜菜",
+        "nameEn": "Capcai Soup",
+        "price": "Rp 40.800",
+        "img": "capcai_kuah"
+      },
+      {
+        "name": "Baby Kailan Bawang Putih",
+        "nameCn": "炒芥兰菜",
+        "nameEn": "Sauteed Baby Kailan with Garlic",
+        "price": "Rp 41.800",
+        "img": "baby_kailan"
+      }
+    ]
+  },
+  {
+    "id": "vegetarian",
+    "label": "Vegetarian",
+    "labelCn": "素食",
+    "labelEn": "Vegetarian",
+    "items": [
+      {
+        "name": "Lamian Vegetarian",
+        "nameCn": "素食主义者拉面",
+        "nameEn": "Vegetarian Lamian",
+        "price": "Rp 41.800",
+        "img": "lamian_vegetarian"
+      },
+      {
+        "name": "Mie Goreng Sayur",
+        "nameCn": "蔬菜炒面",
+        "nameEn": "Vegetarian Fried Noodle",
+        "price": "Rp 40.800",
+        "img": "mie_goreng_sayur"
+      },
+      {
+        "name": "Kwetiaw Goreng Sayur",
+        "nameCn": "蔬菜河粉",
+        "nameEn": "Vegetarian Flat Rice Noodle",
+        "price": "Rp 40.800",
+        "img": "kwetiaw_sayur"
+      },
+      {
+        "name": "Lumpia Sayur",
+        "nameCn": "蔬菜春卷",
+        "nameEn": "Vegetable Spring Roll",
+        "price": "Rp 24.800",
+        "img": "lumpia_sayur"
+      },
+      {
+        "name": "Pao Jamur Tim",
+        "nameCn": "蘑菇包子",
+        "nameEn": "Steamed Mushroom Bun",
+        "price": "Rp 25.800",
+        "img": "pao_jamur_tim"
+      },
+      {
+        "name": "Pao Jamur Goreng",
+        "nameCn": "香菇包",
+        "nameEn": "Fried Mushroom Bun",
+        "price": "Rp 26.800",
+        "img": "pao_jamur_goreng"
+      },
+      {
+        "name": "Tahu Kungpao",
+        "nameCn": "宫保豆腐",
+        "nameEn": "Kungpao Tofu",
+        "price": "Rp 42.800",
+        "img": "tahu_kungpao"
+      },
+      {
+        "name": "Tahu Goreng Cabe Garam",
+        "nameCn": "辣椒盐豆腐",
+        "nameEn": "Chili and Salty Fried Tofu",
+        "price": "Rp 42.800",
+        "img": "tahu_goreng_cabe"
+      },
+      {
+        "name": "Tim Tahu & Udang",
+        "nameCn": "蒸虾豆腐",
+        "nameEn": "Steamed Prawn and Tofu",
+        "price": "Rp 38.800",
+        "img": "tim_tahu_udang"
+      },
+      {
+        "name": "Jamur Enoki Goreng",
+        "nameCn": "炸金针菇",
+        "nameEn": "Fried Enoki Mushroom",
+        "price": "Rp 31.800",
+        "img": "jamur_enoki_goreng"
+      },
+      {
+        "name": "Jamur Enoki Telur Asin",
+        "nameCn": "咸蛋金针菇",
+        "nameEn": "Salted Egg Enoki Mushroom",
+        "price": "Rp 31.800",
+        "img": "jamur_enoki_telur_asin"
+      },
+      {
+        "name": "Capcai Kuah",
+        "nameCn": "雜菜",
+        "nameEn": "Capcai Soup",
+        "price": "Rp 40.800",
+        "img": "capcai_kuah"
+      },
+      {
+        "name": "Bubur Polos",
+        "nameCn": "稀饭",
+        "nameEn": "Plain Congee",
+        "price": "Rp 26.800",
+        "img": "bubur_polos"
+      },
+      {
+        "name": "Bihun Goreng Singapura",
+        "nameCn": "新加坡炒粉条",
+        "nameEn": "Singapore Fried Vermicelli",
+        "price": "Rp 44.800",
+        "img": "bihun_goreng_singapura"
+      },
+      {
+        "name": "Lobak Kau Goreng",
+        "nameCn": "萝卜糕",
+        "nameEn": "Pan Fried Radish Cake",
+        "price": "Rp 31.800",
+        "img": "lobak_kau_goreng"
+      }
+    ]
+  },
+  {
+    "id": "minuman",
+    "label": "Minuman",
+    "labelCn": "饮料",
+    "labelEn": "Beverages",
+    "items": [
+      {
+        "name": "Teh Melati",
+        "nameCn": "茉莉花茶",
+        "nameEn": "Jasmine Tea (Free Flow)",
+        "price": "Rp 17.000",
+        "img": null
+      },
+      {
+        "name": "Teh Es Lemon",
+        "nameCn": "冰柠檬茶",
+        "nameEn": "Ice Lemon Tea",
+        "price": "Rp 23.000",
+        "img": null
+      },
+      {
+        "name": "Teh Krinsantemum",
+        "nameCn": "菊花茶",
+        "nameEn": "Chrysanthemum Tea (Free Flow)",
+        "price": "Rp 19.000",
+        "img": null
+      },
+      {
+        "name": "Teh Es Leci",
+        "nameCn": "冰荔枝茶",
+        "nameEn": "Ice Lychee Tea",
+        "price": "Rp 29.000",
+        "img": null
+      },
+      {
+        "name": "Teh Pu Er",
+        "nameCn": "普洱茶",
+        "nameEn": "Pu'er Tea (Free Flow)",
+        "price": "Rp 17.000",
+        "img": null
+      },
+      {
+        "name": "Teh Tarik (Es/Hangat)",
+        "nameCn": "拉茶",
+        "nameEn": "Special Tea (Ice/Hot)",
+        "price": "Rp 26.000",
+        "img": null
+      },
+      {
+        "name": "Teh Guangyin",
+        "nameCn": "铁观音",
+        "nameEn": "Guanyin Tea (Free Flow)",
+        "price": "Rp 17.000",
+        "img": null
+      },
+      {
+        "name": "Kopi (Es/Hangat)",
+        "nameCn": "咖啡",
+        "nameEn": "Coffee (Ice/Hot)",
+        "price": "Rp 19.000",
+        "img": null
+      },
+      {
+        "name": "Teh Oolong",
+        "nameCn": "乌龙",
+        "nameEn": "Oolong Tea (Free Flow)",
+        "price": "Rp 17.000",
+        "img": null
+      },
+      {
+        "name": "Kopi Susu (Es/Hangat)",
+        "nameCn": "咖啡牛奶",
+        "nameEn": "Coffee Milk (Ice/Hot)",
+        "price": "Rp 23.000",
+        "img": null
+      },
+      {
+        "name": "Teh Si Fang Yuan",
+        "nameCn": "四方缘茶",
+        "nameEn": "Si Fang Yuan Tea (Free Flow)",
+        "price": "Rp 20.000",
+        "img": null
+      },
+      {
+        "name": "Jus Jeruk Segar",
+        "nameCn": "橙汁",
+        "nameEn": "Fresh Orange Juice",
+        "price": "Rp 29.000",
+        "img": null
+      },
+      {
+        "name": "Teh Rosella",
+        "nameCn": "玫瑰花茶",
+        "nameEn": "Rosella Tea (Free Flow)",
+        "price": "Rp 17.000",
+        "img": null
+      },
+      {
+        "name": "Jus Semangka Segar",
+        "nameCn": "西瓜汁",
+        "nameEn": "Fresh Watermelon Juice",
+        "price": "Rp 29.000",
+        "img": null
+      },
+      {
+        "name": "Milo (Es/Hangat)",
+        "nameCn": "米洛",
+        "nameEn": "Milo (Ice/Hot)",
+        "price": "Rp 23.000",
+        "img": null
+      },
+      {
+        "name": "Jus Melon Segar",
+        "nameCn": "瓜汁",
+        "nameEn": "Fresh Melon Juice",
+        "price": "Rp 29.000",
+        "img": null
+      },
+      {
+        "name": "Teh Tawar (Es/Hangat)",
+        "nameCn": "茶(无糖)",
+        "nameEn": "Plain Tea (Ice/Hot)",
+        "price": "Rp 14.000",
+        "img": null
+      },
+      {
+        "name": "Jus Pepaya Segar",
+        "nameCn": "木瓜汁",
+        "nameEn": "Fresh Papaya Juice",
+        "price": "Rp 29.000",
+        "img": null
+      },
+      {
+        "name": "Teh Manis (Es/Hot)",
+        "nameCn": "甜茶",
+        "nameEn": "Sweet Tea (Ice/Hot)",
+        "price": "Rp 15.000",
+        "img": null
+      },
+      {
+        "name": "Jus Sirsak Segar",
+        "nameCn": "刺番荔枝汁",
+        "nameEn": "Fresh Soursop Juice",
+        "price": "Rp 33.000",
+        "img": null
+      },
+      {
+        "name": "Jus Kendondong Samboi",
+        "nameCn": "番橄榄汁",
+        "nameEn": "Fresh Ambarella Juice",
+        "price": "Rp 30.000",
+        "img": null
+      },
+      {
+        "name": "Jus Buah Naga",
+        "nameCn": "火龙果汁",
+        "nameEn": "Fresh Dragon Fruit Juice",
+        "price": "Rp 33.000",
+        "img": null
+      },
+      {
+        "name": "Jus Alpukat Segar",
+        "nameCn": "鳄梨汁",
+        "nameEn": "Fresh Avocado Juice",
+        "price": "Rp 35.000",
+        "img": null
+      },
+      {
+        "name": "Jus Apel Segar",
+        "nameCn": "苹果汁",
+        "nameEn": "Fresh Apple Juice",
+        "price": "Rp 33.000",
+        "img": null
+      },
+      {
+        "name": "Milk Shake (Vanila/Stroberi/Coklat)",
+        "nameCn": "奶昔",
+        "nameEn": "Milk Shake",
+        "price": "Rp 39.000",
+        "img": null
+      },
+      {
+        "name": "Jeruk Samboi (Es/Hangat)",
+        "nameCn": "酸橙汁",
+        "nameEn": "Sour Ice Orange (Ice/Hot)",
+        "price": "Rp 30.000",
+        "img": null
+      },
+      {
+        "name": "Air Mineral",
+        "nameCn": "矿泉水",
+        "nameEn": "Mineral Water",
+        "price": "Rp 12.000",
+        "img": null
+      },
+      {
+        "name": "Bir Bintang",
+        "nameCn": "BINTANG啤酒",
+        "nameEn": "Bintang Beer",
+        "price": "Rp 36.000",
+        "img": null
+      },
+      {
+        "name": "Tiger",
+        "nameCn": "Tiger啤酒",
+        "nameEn": "Tiger Beer",
+        "price": "Rp 36.000",
+        "img": null
+      },
+      {
+        "name": "Carlsberg",
+        "nameCn": "Carlsberg啤酒",
+        "nameEn": "Carlsberg Beer",
+        "price": "Rp 36.000",
+        "img": null
+      },
+      {
+        "name": "Heineken",
+        "nameCn": "Heineken啤酒",
+        "nameEn": "Heineken Beer",
+        "price": "Rp 36.000",
+        "img": null
+      },
+      {
+        "name": "Guinness Stout",
+        "nameCn": "Guinness啤酒",
+        "nameEn": "Guinness Stout Beer",
+        "price": "Rp 36.000",
+        "img": null
+      },
+      {
+        "name": "Fanta",
+        "nameCn": "芬达",
+        "nameEn": "Fanta",
+        "price": "Rp 19.000",
+        "img": null
+      },
+      {
+        "name": "Coca Cola",
+        "nameCn": "可口可乐",
+        "nameEn": "Coca Cola",
+        "price": "Rp 19.000",
+        "img": null
+      },
+      {
+        "name": "Sprite",
+        "nameCn": "雪碧",
+        "nameEn": "Sprite",
+        "price": "Rp 19.000",
+        "img": null
+      }
+    ]
+  }
+]
